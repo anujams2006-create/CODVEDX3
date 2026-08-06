@@ -1,0 +1,7 @@
+Flask 
+nltk
+scikit-learn
+numpy
+scipy
+joblib
+gunicorn
